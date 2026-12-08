@@ -9,7 +9,7 @@
             </el-icon>
           </div>
           <div class="logo-text-wrapper">
-            <span class="logo-text">栖职招聘</span>
+            <span class="logo-text">智聘Link</span>
             <span class="logo-subtitle">Recruitment Platform</span>
           </div>
         </router-link>

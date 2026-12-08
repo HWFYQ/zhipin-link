@@ -4,7 +4,7 @@
       <el-col :span="24">
         <div class="welcome-banner">
           <div class="welcome-content">
-            <h2>栖职招聘 招聘管理平台</h2>
+            <h2>智聘Link 招聘管理平台</h2>
             <p>高效管理，精准匹配，助力企业与人才双向奔赴</p>
           </div>
           <div class="welcome-stats">

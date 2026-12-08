@@ -11,7 +11,7 @@
             <div class="logo-wrapper">
               <el-icon class="logo-icon" size="56"><Briefcase /></el-icon>
             </div>
-            <h1 class="brand-name">栖职招聘</h1>
+            <h1 class="brand-name">智聘Link</h1>
             <p class="brand-tagline">连接人才·成就未来</p>
           </div>
 
@@ -19,7 +19,7 @@
           <div class="intro-main">
             <h2 class="intro-headline">开启您的职业旅程</h2>
             <p class="intro-text">
-              加入栖职招聘招聘平台，无论您是寻找理想工作的求职者，
+              加入智聘Link招聘平台，无论您是寻找理想工作的求职者，
               还是寻找优秀人才的招聘者，我们都为您提供专业的服务。
             </p>
 
@@ -84,7 +84,7 @@
 
         <div class="register-header">
           <h1 class="register-title">创建账户</h1>
-          <p class="register-subtitle">注册栖职招聘，开启职业新征程</p>
+          <p class="register-subtitle">注册智聘Link，开启职业新征程</p>
         </div>
 
         <el-form

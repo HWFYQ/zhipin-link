@@ -17,7 +17,7 @@
             <div class="logo-icon">
               <el-icon size="20"><Suitcase /></el-icon>
             </div>
-            <span class="logo-text">栖职招聘</span>
+            <span class="logo-text">智聘Link</span>
             <span class="logo-badge">管理后台</span>
           </div>
 
@@ -151,7 +151,7 @@
       <el-footer class="admin-footer">
         <div class="footer-content">
           <div class="footer-left">
-            2026 栖职招聘 管理后台 | 智能招聘平台
+            2026 智聘Link 管理后台 | 智能招聘平台
           </div>
           <div class="footer-right">
             <span class="status-indicator">

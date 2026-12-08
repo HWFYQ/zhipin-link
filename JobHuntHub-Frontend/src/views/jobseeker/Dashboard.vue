@@ -298,7 +298,7 @@ const statistics = ref({
 
 const banners = ref([
   {
-    title: '欢迎来到栖职招聘平台',
+    title: '欢迎来到智聘Link平台',
     description: '为您提供最优质的职位推荐服务',
     image: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800'
   },
@@ -308,7 +308,7 @@ const banners = ref([
     image: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800'
   },
   {
-    title: '找工作，上栖职招聘',
+    title: '找工作，上智聘Link',
     description: '精准匹配，快速入职',
     image: 'https://images.unsplash.com/photo-1553877522-43269d4ea984?w=800'
   }

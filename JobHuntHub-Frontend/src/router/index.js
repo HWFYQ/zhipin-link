@@ -388,7 +388,7 @@ router.beforeEach(async (to, from, next) => {
   const userStore = useUserStore()
 
   if (to.meta.title) {
-    document.title = `${to.meta.title} - 栖职招聘`
+    document.title = `${to.meta.title} - 智聘Link`
   }
 
   if (to.meta.requiresAuth) {

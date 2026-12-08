@@ -15,7 +15,7 @@
                 <span>智能招聘平台</span>
               </div>
               <h1 class="hero-title">
-                栖职招聘
+                智聘Link
                 <span class="title-highlight">招聘平台</span>
               </h1>
               <p class="hero-description">

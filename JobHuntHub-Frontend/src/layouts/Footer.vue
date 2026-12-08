@@ -5,7 +5,7 @@
         <div class="footer-left">
           <span class="copyright">© 2025 EchoOfMemories</span>
           <span class="separator">|</span>
-          <span class="project-info">栖职招聘平台</span>
+          <span class="project-info">智聘Link平台</span>
         </div>
 
         <div class="footer-right">

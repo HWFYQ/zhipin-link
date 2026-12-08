@@ -11,7 +11,7 @@
             <div class="logo-wrapper">
               <el-icon class="logo-icon" size="56"><Briefcase /></el-icon>
             </div>
-            <h1 class="brand-name">栖职招聘</h1>
+            <h1 class="brand-name">智聘Link</h1>
             <p class="brand-tagline">连接人才·成就未来</p>
           </div>
 
@@ -84,7 +84,7 @@
 
         <div class="login-header">
           <h1 class="login-title">欢迎回来</h1>
-          <p class="login-subtitle">登录您的栖职招聘账户</p>
+          <p class="login-subtitle">登录您的智聘Link账户</p>
         </div>
 
         <el-form

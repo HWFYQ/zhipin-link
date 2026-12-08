@@ -34,7 +34,7 @@ public class AiController {
             """;
             
     private static final String RECRUITER_ASSISTANT_PROMPT = """
-            你是JobHuntHub招聘平台的专业AI招聘助手，专门为招聘者提供服务。
+            你是智聘Link招聘平台的专业AI招聘助手，专门为招聘者提供服务。
             你的职责包括：
             1. 协助招聘者撰写和优化职位描述
             2. 提供面试问题建议和候选人评估指导
