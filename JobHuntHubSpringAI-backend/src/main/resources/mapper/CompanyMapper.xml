@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.echoofmemories.project.mapper.CompanyMapper">
+
+    <resultMap id="CompanyResultMap" type="com.echoofmemories.project.entity.Company">
+        <id property="id" column="id"/>
+        <result property="name" column="name"/>
+        <result property="logo" column="logo"/>
+        <result property="industry" column="industry"/>
+        <result property="scale" column="scale"/>
+        <result property="intro" column="intro"/>
+        <result property="address" column="address"/>
+        <result property="contactPerson" column="contact_person"/>
+        <result property="contactPhone" column="contact_phone"/>
+        <result property="website" column="website"/>
+        <result property="certificationStatus" column="certification_status"/>
+        <result property="userId" column="user_id"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateTime" column="update_time"/>
+        <result property="deleted" column="deleted"/>
+        <result property="creatorName" column="creator_name"/>
+    </resultMap>
+
+    <select id="selectCompanyPage" resultMap="CompanyResultMap">
+        SELECT c.*, u.nickname AS creator_name
+        FROM sys_company c
+        LEFT JOIN sys_user u ON c.user_id = u.id
+        WHERE c.deleted = 0
+        <if test="name != null and name != ''">
+            AND c.name LIKE CONCAT('%', #{name}, '%')
+        </if>
+        <if test="industry != null and industry != ''">
+            AND c.industry = #{industry}
+        </if>
+        <if test="certificationStatus != null">
+            AND c.certification_status = #{certificationStatus}
+        </if>
+        ORDER BY c.create_time DESC
+    </select>
+
+    <select id="selectCompanyWithCreator" resultMap="CompanyResultMap">
+        SELECT c.*, u.nickname AS creator_name
+        FROM sys_company c
+        LEFT JOIN sys_user u ON c.user_id = u.id
+        WHERE c.id = #{id} AND c.deleted = 0
+    </select>
+
+</mapper>

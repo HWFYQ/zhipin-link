@@ -1,0 +1,36 @@
+# ========== 通用 ==========
+.DS_Store
+Thumbs.db
+*.log
+logs/
+*.bak
+
+# ========== IDE ==========
+.idea/
+*.iml
+.vscode/
+!.vscode/extensions.json
+
+# ========== 本地环境变量 / 密钥 ==========
+.env.local
+.env.*.local
+*.pem
+*.p12
+
+# ========== 前端 ==========
+JobHuntHub-Frontend/node_modules/
+JobHuntHub-Frontend/dist/
+JobHuntHub-Frontend/dist-ssr/
+JobHuntHub-Frontend/coverage/
+JobHuntHub-Frontend/.vite/
+dump.rdb
+JobHuntHub-Frontend/playwright-report/
+JobHuntHub-Frontend/test-results/
+JobHuntHub-Frontend/cypress/videos/
+JobHuntHub-Frontend/cypress/screenshots/
+
+# ========== 后端 ==========
+JobHuntHubSpringAI-backend/target/
+JobHuntHubSpringAI-backend/uploads/
+JobHuntHubSpringAI-backend/logs/
+JobHuntHubSpringAI-backend/*.log

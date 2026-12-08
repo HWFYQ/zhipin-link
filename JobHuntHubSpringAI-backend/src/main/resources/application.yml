@@ -1,0 +1,111 @@
+server:
+  port: ${SERVER_PORT:8006}
+  servlet:
+    context-path: /api
+
+# Spring Boot 配置
+spring:
+  application:
+    name: jobhunthub-springai-backend
+
+
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:123456}
+    url: "${DB_URL:jdbc:mysql://127.0.0.1:3306/job_hunt_hub?useUnicode=true&characterEncoding=utf-8&allowMultiQueries=true&useSSL=false&serverTimezone=GMT%2b8&allowPublicKeyRetrieval=true}"
+
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+    default-property-inclusion: non_null
+
+  mvc:
+    pathmatch:
+      matching-strategy: ANT_PATH_MATCHER
+
+  # Spring AI 配置（参考文章配置方式）
+  ai:
+    openai:
+      base-url: ${AI_BASE_URL:https://api.siliconflow.cn}
+      # 请通过环境变量 SILICONFLOW_API_KEY 配置自己的密钥；未配置时服务可正常启动，但 AI 相关功能不可用
+      api-key: ${SILICONFLOW_API_KEY:sk-no-key-configured}
+      chat:
+        options:
+          model: deepseek-ai/DeepSeek-V3
+          temperature: 0.7
+        completions-path: /v1/chat/completions
+  data:
+    redis:
+      host: ${REDIS_HOST:127.0.0.1}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:123456}
+      # 云 Redis（如 Upstash）通常要求 TLS，部署时设为 true
+      ssl:
+        enabled: ${REDIS_SSL:false}
+      database: 0
+      timeout: 5000ms
+      lettuce:
+        pool:
+          max-active: 20
+          max-idle: 10
+          min-idle: 5
+          max-wait: 2000ms
+        shutdown-timeout: 100ms
+
+# MyBatis Plus 配置
+mybatis-plus:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.echoofmemories.project.entity
+  configuration:
+    map-underscore-to-camel-case: true
+    cache-enabled: false
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: AUTO
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+# 日志配置
+logging:
+  level:
+    com.echoofmemories.project: debug
+    org.springframework.web: info
+  pattern:
+    console: '%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n'
+
+# Knife4j Swagger 配置
+knife4j:
+  enable: true
+  setting:
+    language: zh-CN
+    enable-swagger-models: true
+    enable-document-manage: true
+    swagger-model-name: 实体类列表
+
+# 自定义配置
+project:
+  jwt:
+    # 生产环境务必通过环境变量 JWT_SECRET 覆盖为随机长字符串
+    secret: ${JWT_SECRET:dev-only-secret-change-me-in-production}
+    expire-time: 7200000  # 2小时
+  file:
+    upload-path: ${UPLOAD_PATH:${user.dir}/uploads/}
+    max-size: 100MB
+    allowed-types: jpg,jpeg,png,gif,pdf,doc,docx,xls,xlsx,txt
+
+# AI功能配置 (兼容旧版配置格式)
+ai:
+  enabled: ${AI_ENABLED:true}
+  features:
+    rate-limit: ${AI_RATE_LIMIT:3}
+    content-filter: ${AI_CONTENT_FILTER:true}
+

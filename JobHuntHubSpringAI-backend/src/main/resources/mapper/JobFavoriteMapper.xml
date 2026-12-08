@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.echoofmemories.project.mapper.JobFavoriteMapper">
+
+    <resultMap id="JobFavoriteResultMap" type="com.echoofmemories.project.entity.JobFavorite">
+        <id property="id" column="id"/>
+        <result property="userId" column="user_id"/>
+        <result property="jobId" column="job_id"/>
+        <result property="createTime" column="create_time"/>
+        <result property="deleted" column="deleted"/>
+        <result property="jobTitle" column="job_title"/>
+        <result property="companyName" column="company_name"/>
+        <result property="companyLogo" column="company_logo"/>
+        <result property="location" column="location"/>
+        <result property="salaryMin" column="salary_min"/>
+        <result property="salaryMax" column="salary_max"/>
+        <result property="jobStatus" column="job_status"/>
+    </resultMap>
+
+    <select id="selectFavoritesByUserId" resultMap="JobFavoriteResultMap">
+        SELECT f.*, 
+               j.title AS job_title,
+               j.location,
+               j.salary_min,
+               j.salary_max,
+               j.status AS job_status,
+               c.name AS company_name,
+               c.logo AS company_logo
+        FROM sys_job_favorite f
+        LEFT JOIN sys_job j ON f.job_id = j.id
+        LEFT JOIN sys_company c ON j.company_id = c.id
+        WHERE f.user_id = #{userId} AND f.deleted = 0
+        ORDER BY f.create_time DESC
+    </select>
+
+    <select id="checkFavoriteExists" resultType="int">
+        SELECT COUNT(*)
+        FROM sys_job_favorite
+        WHERE user_id = #{userId} 
+          AND job_id = #{jobId} 
+          AND deleted = 0
+    </select>
+
+    <select id="selectFavoriteByUserAndJob" resultMap="JobFavoriteResultMap">
+        SELECT *
+        FROM sys_job_favorite
+        WHERE user_id = #{userId} 
+          AND job_id = #{jobId} 
+          AND deleted = 0
+        LIMIT 1
+    </select>
+
+</mapper>

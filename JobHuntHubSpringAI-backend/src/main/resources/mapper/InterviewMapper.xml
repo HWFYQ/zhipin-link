@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.echoofmemories.project.mapper.InterviewMapper">
+
+    <resultMap id="InterviewResultMap" type="com.echoofmemories.project.entity.Interview">
+        <id property="id" column="id"/>
+        <result property="applicationId" column="application_id"/>
+        <result property="userId" column="user_id"/>
+        <result property="recruiterId" column="recruiter_id"/>
+        <result property="jobId" column="job_id"/>
+        <result property="interviewTime" column="interview_time"/>
+        <result property="interviewLocation" column="interview_location"/>
+        <result property="interviewType" column="interview_type"/>
+        <result property="contactPerson" column="contact_person"/>
+        <result property="contactPhone" column="contact_phone"/>
+        <result property="notes" column="notes"/>
+        <result property="status" column="status"/>
+        <result property="cancelReason" column="cancel_reason"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateTime" column="update_time"/>
+        <result property="deleted" column="deleted"/>
+        <result property="jobTitle" column="job_title"/>
+        <result property="companyName" column="company_name"/>
+        <result property="companyLogo" column="company_logo"/>
+        <result property="applicantName" column="applicant_name"/>
+        <result property="recruiterName" column="recruiter_name"/>
+        <result property="jobseekerAvatar" column="jobseeker_avatar"/>
+        <result property="recruiterAvatar" column="recruiter_avatar"/>
+    </resultMap>
+
+    <select id="selectInterviewsByJobseeker" resultMap="InterviewResultMap">
+        SELECT i.*, 
+               j.title AS job_title,
+               c.name AS company_name,
+               c.logo AS company_logo,
+               u2.nickname AS recruiter_name,
+               u2.avatar AS recruiter_avatar
+        FROM sys_interview i
+        LEFT JOIN sys_job j ON i.job_id = j.id
+        LEFT JOIN sys_company c ON j.company_id = c.id
+        LEFT JOIN sys_user u2 ON i.recruiter_id = u2.id
+        WHERE i.user_id = #{userId} AND i.deleted = 0
+        <if test="status != null">
+            AND i.status = #{status}
+        </if>
+        ORDER BY i.interview_time DESC
+    </select>
+
+    <select id="selectInterviewsByRecruiter" resultMap="InterviewResultMap">
+        SELECT i.*, 
+               j.title AS job_title,
+               c.name AS company_name,
+               c.logo AS company_logo,
+               u1.nickname AS applicant_name,
+               u1.avatar AS jobseeker_avatar
+        FROM sys_interview i
+        LEFT JOIN sys_job j ON i.job_id = j.id
+        LEFT JOIN sys_company c ON j.company_id = c.id
+        LEFT JOIN sys_user u1 ON i.user_id = u1.id
+        WHERE i.recruiter_id = #{recruiterId} AND i.deleted = 0
+        <if test="status != null">
+            AND i.status = #{status}
+        </if>
+        <if test="keyword != null and keyword != ''">
+            AND (u1.nickname LIKE CONCAT('%', #{keyword}, '%') 
+                 OR u1.username LIKE CONCAT('%', #{keyword}, '%')
+                 OR j.title LIKE CONCAT('%', #{keyword}, '%'))
+        </if>
+        ORDER BY i.interview_time DESC
+    </select>
+
+    <select id="selectAllInterviews" resultMap="InterviewResultMap">
+        SELECT i.*, 
+               j.title AS job_title,
+               c.name AS company_name,
+               c.logo AS company_logo,
+               u1.nickname AS applicant_name,
+               u1.avatar AS jobseeker_avatar,
+               u2.nickname AS recruiter_name,
+               u2.avatar AS recruiter_avatar
+        FROM sys_interview i
+        LEFT JOIN sys_job j ON i.job_id = j.id
+        LEFT JOIN sys_company c ON j.company_id = c.id
+        LEFT JOIN sys_user u1 ON i.user_id = u1.id
+        LEFT JOIN sys_user u2 ON i.recruiter_id = u2.id
+        WHERE i.deleted = 0
+        <if test="status != null">
+            AND i.status = #{status}
+        </if>
+        ORDER BY i.interview_time DESC
+    </select>
+
+    <select id="selectInterviewWithDetails" resultMap="InterviewResultMap">
+        SELECT i.*, 
+               j.title AS job_title,
+               c.name AS company_name,
+               c.logo AS company_logo,
+               u1.nickname AS applicant_name,
+               u1.avatar AS jobseeker_avatar,
+               u2.nickname AS recruiter_name,
+               u2.avatar AS recruiter_avatar
+        FROM sys_interview i
+        LEFT JOIN sys_job j ON i.job_id = j.id
+        LEFT JOIN sys_company c ON j.company_id = c.id
+        LEFT JOIN sys_user u1 ON i.user_id = u1.id
+        LEFT JOIN sys_user u2 ON i.recruiter_id = u2.id
+        WHERE i.id = #{id} AND i.deleted = 0
+    </select>
+
+</mapper>
