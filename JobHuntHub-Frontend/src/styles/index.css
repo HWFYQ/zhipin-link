@@ -53,6 +53,12 @@
   /* 过渡：去掉 bounce / 上浮 */
   --transition: all 0.2s ease;
 
+  /* 兼容旧组件引用的变量（去 AI 化后赋扁平值，避免变量失效导致样式回退） */
+  --bg-gradient: var(--primary-color);          /* 原为蓝色渐变，现纯色橙 */
+  --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.06); /* 原为重阴影，现极淡 */
+  --border-radius-sm: 4px;
+  --border-radius-md: 6px;
+
   /* ===== Element Plus 主色覆盖为橙 ===== */
   --el-color-primary: #ff6a00;
   --el-color-primary-light-3: #ff974d;
