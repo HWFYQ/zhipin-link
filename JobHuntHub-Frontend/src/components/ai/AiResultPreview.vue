@@ -337,7 +337,7 @@ watch(() => props.result, (newResult) => {
 
 .duration {
   font-size: 12px;
-  color: #409eff;
+  color: var(--primary-color);
 }
 
 .header-actions {

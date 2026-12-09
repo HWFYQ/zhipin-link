@@ -467,7 +467,7 @@ watch(() => props.interviewId, () => fetchMessages())
 }
 
 .my-message .message-bubble {
-  background: #3b82f6;
+  background: var(--primary-color);
   color: #ffffff;
   border: none;
 }
@@ -483,7 +483,7 @@ watch(() => props.interviewId, () => fetchMessages())
 }
 
 .read-status.is-read {
-  color: #409eff;
+  color: var(--primary-color);
 }
 
 .chat-footer {
@@ -519,7 +519,7 @@ watch(() => props.interviewId, () => fetchMessages())
 
 .tool-btn:hover {
   background: #f0f7ff;
-  color: #409eff;
+  color: var(--primary-color);
 }
 
 .tool-btn span {
@@ -539,9 +539,9 @@ watch(() => props.interviewId, () => fetchMessages())
 }
 
 .input-container:focus-within {
-  border-color: #409eff;
+  border-color: var(--primary-color);
   background: #ffffff;
-  box-shadow: 0 4px 20px rgba(64, 158, 255, 0.08);
+  box-shadow: 0 4px 20px rgba(255, 106, 0, 0.08);
 }
 
 .modern-chat-input :deep(.el-textarea__inner) {
@@ -572,9 +572,9 @@ watch(() => props.interviewId, () => fetchMessages())
   border-radius: 14px;
   font-weight: 600;
   letter-spacing: 0.5px;
-  background: linear-gradient(135deg, #409eff 0%, #337ecc 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, #337ecc 100%);
   border: none;
-  box-shadow: 0 4px 15px rgba(64, 158, 255, 0.25);
+  box-shadow: 0 4px 15px rgba(255, 106, 0, 0.25);
 }
 
 /* Emoji Popover Styles */
@@ -640,10 +640,10 @@ watch(() => props.interviewId, () => fetchMessages())
 
 .phrase-item:hover {
   background: #ffffff;
-  border-color: rgba(64, 158, 255, 0.2);
-  color: #409eff;
+  border-color: rgba(255, 106, 0, 0.2);
+  color: var(--primary-color);
   transform: translateX(4px);
-  box-shadow: 0 4px 12px rgba(64, 158, 255, 0.08);
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.08);
 }
 
 .empty-chat {
@@ -662,7 +662,7 @@ watch(() => props.interviewId, () => fetchMessages())
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #409eff;
+  color: var(--primary-color);
   margin-bottom: 20px;
 }
 

@@ -286,6 +286,7 @@ import { getHotJobsApi } from '@/api/job'
 import { getMyApplicationsApi } from '@/api/application'
 import { getJobseekerInterviewsApi, confirmInterviewApi } from '@/api/interview'
 import { recommendJobs } from '@/api/smartAi'
+import JobRecommendation from '@/components/ai/JobRecommendation.vue'
 
 const router = useRouter()
 
@@ -657,20 +658,20 @@ onMounted(() => {
 }
 
 .mini-stat-card.applications {
-  border-color: #409eff;
+  border-color: var(--primary-color);
 }
 
 .mini-stat-card.applications:hover {
-  background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   color: white;
 }
 
 .mini-stat-card.interviews {
-  border-color: #409eff;
+  border-color: var(--primary-color);
 }
 
 .mini-stat-card.interviews:hover {
-  background: linear-gradient(135deg, #409eff 0%, #79bbff 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, #ffb580 100%);
   color: white;
 }
 
@@ -837,8 +838,8 @@ onMounted(() => {
 
 .job-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(64, 158, 255, 0.15);
-  border-color: #409eff;
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.15);
+  border-color: var(--primary-color);
 }
 
 .job-header {
@@ -882,7 +883,7 @@ onMounted(() => {
 .job-salary {
   font-size: 18px;
   font-weight: 700;
-  color: #f5576c;
+  color: var(--accent-color);
   margin-bottom: 12px;
 }
 
@@ -926,7 +927,7 @@ onMounted(() => {
 .date-day {
   font-size: 22px;
   font-weight: 700;
-  color: #409eff;
+  color: var(--primary-color);
   line-height: 1;
 }
 
@@ -961,7 +962,7 @@ onMounted(() => {
 }
 
 .interview-time {
-  color: #409eff;
+  color: var(--primary-color);
   font-weight: 500;
   margin-top: 2px;
 }

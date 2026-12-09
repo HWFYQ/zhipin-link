@@ -495,7 +495,7 @@ onMounted(() => {
 }
 
 .detail-value a {
-  color: #409eff;
+  color: var(--primary-color);
   text-decoration: none;
 }
 
@@ -597,7 +597,7 @@ onMounted(() => {
 }
 
 .logo-uploader:hover {
-  border-color: #409eff;
+  border-color: var(--primary-color);
 }
 
 .logo-uploader :deep(.el-upload) {

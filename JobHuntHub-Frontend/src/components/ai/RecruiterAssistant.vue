@@ -273,21 +273,21 @@ onBeforeUnmount(() => {
 .assistant-float-btn {
   width: 60px;
   height: 60px;
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   color: white;
   cursor: pointer;
-  box-shadow: 0 4px 20px rgba(24, 144, 255, 0.3);
+  box-shadow: 0 4px 20px rgba(255, 106, 0, 0.3);
   transition: all 0.3s ease;
   position: relative;
 }
 
 .assistant-float-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 25px rgba(24, 144, 255, 0.4);
+  box-shadow: 0 6px 25px rgba(255, 106, 0, 0.4);
 }
 
 .unread-dot {
@@ -317,7 +317,7 @@ onBeforeUnmount(() => {
 /* 头部 */
 .chat-header {
   padding: 16px 20px;
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   color: white;
   display: flex;
   align-items: center;
@@ -368,7 +368,7 @@ onBeforeUnmount(() => {
 }
 
 .welcome-icon {
-  color: #1890ff;
+  color: var(--primary-color);
   margin-bottom: 12px;
 }
 
@@ -407,7 +407,7 @@ onBeforeUnmount(() => {
 }
 
 .message-item.assistant .message-avatar {
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   color: white;
 }
 
@@ -433,7 +433,7 @@ onBeforeUnmount(() => {
 }
 
 .message-item.user .message-bubble {
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   color: white;
 }
 
@@ -463,7 +463,7 @@ onBeforeUnmount(() => {
 .typing-indicator span {
   width: 6px;
   height: 6px;
-  background: #1890ff;
+  background: var(--primary-color);
   border-radius: 50%;
   animation: typing 1.4s infinite ease-in-out;
 }
@@ -506,7 +506,7 @@ onBeforeUnmount(() => {
   align-items: center;
   gap: 8px;
   font-size: 14px;
-  color: #1890ff;
+  color: var(--primary-color);
 }
 
 .quick-action-item:hover {
@@ -530,13 +530,13 @@ onBeforeUnmount(() => {
 }
 
 .chat-input :deep(.el-textarea__inner):focus {
-  border-color: #1890ff;
+  border-color: var(--primary-color);
 }
 
 .send-btn {
   height: 40px;
   border-radius: 12px;
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   border: none;
 }
 

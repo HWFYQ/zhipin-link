@@ -224,7 +224,7 @@ const handleLogin = async () => {
 
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+  to { opacity: 1;  }
 }
 
 .login-container {
@@ -244,7 +244,7 @@ const handleLogin = async () => {
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background: linear-gradient(135deg, #e6f7ff 0%, #f0f9ff 100%);
+  background: var(--bg-soft);
 }
 
 .intro-bg {
@@ -278,16 +278,16 @@ const handleLogin = async () => {
   justify-content: center;
   width: 80px;
   height: 80px;
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   border-radius: 16px;
   margin-bottom: 20px;
-  box-shadow: 0 10px 30px rgba(24, 144, 255, 0.25);
+  box-shadow: 0 10px 30px rgba(255, 106, 0, 0.25);
   transition: all 0.3s ease;
 }
 
 .logo-wrapper:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 14px 40px rgba(24, 144, 255, 0.35);
+  
+  box-shadow: 0 14px 40px rgba(255, 106, 0, 0.35);
 }
 
 .logo-icon {
@@ -300,7 +300,7 @@ const handleLogin = async () => {
   font-weight: 900;
   margin: 0 0 8px 0;
   letter-spacing: -0.5px;
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -351,9 +351,9 @@ const handleLogin = async () => {
 }
 
 .feature-card:hover {
-  border-color: #1890ff;
-  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.15);
-  transform: translateY(-2px);
+  border-color: var(--primary-color);
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.15);
+  
 }
 
 .feature-icon {
@@ -362,7 +362,7 @@ const handleLogin = async () => {
   justify-content: center;
   width: 40px;
   height: 40px;
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   border-radius: 8px;
   flex-shrink: 0;
 }
@@ -402,7 +402,7 @@ const handleLogin = async () => {
 }
 
 .showcase-image:hover {
-  transform: translateY(-4px);
+  
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
@@ -443,7 +443,7 @@ const handleLogin = async () => {
   left: 0;
   width: 100%;
   height: 4px;
-  background: linear-gradient(90deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(90deg, var(--primary-color) 0%, var(--primary-hover) 100%);
 }
 
 .form-decoration {
@@ -452,7 +452,7 @@ const handleLogin = async () => {
   right: -100px;
   width: 300px;
   height: 300px;
-  background: linear-gradient(135deg, rgba(24, 144, 255, 0.1) 0%, rgba(9, 109, 217, 0.05) 100%);
+  background: linear-gradient(135deg, rgba(255, 106, 0, 0.1) 0%, rgba(232, 95, 0, 0.05) 100%);
   border-radius: 50%;
   z-index: 0;
 }
@@ -469,7 +469,7 @@ const handleLogin = async () => {
   font-weight: 800;
   color: #1a1a1a;
   margin-bottom: 10px;
-  background: linear-gradient(135deg, #1890ff, #096dd9);
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-hover));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -502,24 +502,24 @@ const handleLogin = async () => {
   font-size: 17px;
   font-weight: 600;
   border-radius: 26px;
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   border: none;
   position: relative;
   overflow: hidden;
   transition: all 0.3s ease;
-  box-shadow: 0 8px 20px rgba(24, 144, 255, 0.35);
+  box-shadow: 0 8px 20px rgba(255, 106, 0, 0.35);
   letter-spacing: 0.5px;
   margin-top: 8px;
 }
 
 .login-btn:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 12px 30px rgba(24, 144, 255, 0.45);
+  
+  box-shadow: 0 12px 30px rgba(255, 106, 0, 0.45);
 }
 
 .login-btn:active {
-  transform: translateY(0);
-  box-shadow: 0 6px 18px rgba(24, 144, 255, 0.35);
+  
+  box-shadow: 0 6px 18px rgba(255, 106, 0, 0.35);
 }
 
 .login-btn::before {
@@ -591,12 +591,12 @@ const handleLogin = async () => {
 
 .login-form :deep(.el-input__wrapper:hover) {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  border-color: rgba(24, 144, 255, 0.3);
+  border-color: rgba(255, 106, 0, 0.3);
 }
 
 .login-form :deep(.el-input__wrapper.is-focus) {
-  box-shadow: 0 0 0 3px rgba(24, 144, 255, 0.15), 0 4px 12px rgba(0, 0, 0, 0.08);
-  border-color: #1890ff;
+  box-shadow: 0 0 0 3px rgba(255, 106, 0, 0.15), 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: var(--primary-color);
 }
 
 @media (max-width: 1024px) {

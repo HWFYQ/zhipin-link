@@ -307,12 +307,12 @@ defineExpose({
 .prompt-textarea,
 .context-textarea {
   --el-input-border-color: #e4e7ed;
-  --el-input-focus-border-color: #409eff;
+  --el-input-focus-border-color: var(--primary-color);
 }
 
 .prompt-textarea:focus-within,
 .context-textarea:focus-within {
-  --el-input-border-color: #409eff;
+  --el-input-border-color: var(--primary-color);
 }
 
 .advanced-section {

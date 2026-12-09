@@ -299,14 +299,14 @@ const toggleFullscreen = () => {
 }
 
 .admin-header {
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   border-bottom: none;
   padding: 0 28px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   height: 64px;
-  box-shadow: 0 2px 12px rgba(24, 144, 255, 0.3);
+  box-shadow: 0 2px 12px rgba(255, 106, 0, 0.3);
   position: relative;
   z-index: 10;
 }

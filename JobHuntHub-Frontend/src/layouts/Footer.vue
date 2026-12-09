@@ -32,7 +32,7 @@
   position: relative;
   overflow: hidden;
   height: 56px;
-  border-top: 1px solid rgba(24, 144, 255, 0.1);
+  border-top: 1px solid rgba(255, 106, 0, 0.1);
 }
 
 .footer::before {
@@ -42,7 +42,7 @@
   left: 0;
   width: 100%;
   height: 2px;
-  background: linear-gradient(135deg, #91d5ff 0%, #40a9ff 50%, #1890ff 100%);
+  background: linear-gradient(135deg, #ffd2b3 0%, var(--primary-color) 50%, var(--primary-color) 100%);
   opacity: 0.5;
 }
 
@@ -94,14 +94,14 @@
   left: 0;
   width: 100%;
   height: 1px;
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   transform: scaleX(0);
   transform-origin: right;
   transition: transform 0.3s ease;
 }
 
 .footer-link:hover {
-  color: #1890ff;
+  color: var(--primary-color);
 }
 
 .footer-link:hover::after {

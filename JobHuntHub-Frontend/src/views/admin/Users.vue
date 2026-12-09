@@ -698,8 +698,8 @@ onMounted(() => {
   filter: brightness(1.05);
 }
 
-.stat-box.total-bg { background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%); }
-.stat-box.jobseeker-bg { background: linear-gradient(135deg, #409eff 0%, #79bbff 100%); }
+.stat-box.total-bg { background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%); }
+.stat-box.jobseeker-bg { background: linear-gradient(135deg, var(--primary-color) 0%, #ffb580 100%); }
 .stat-box.recruiter-bg { background: linear-gradient(135deg, #e6a23c 0%, #f5c563 100%); }
 .stat-box.admin-bg { background: linear-gradient(135deg, #909399 0%, #b3b8bd 100%); }
 
@@ -895,7 +895,7 @@ onMounted(() => {
   color: #333;
   margin: 0 0 16px 0;
   padding-bottom: 8px;
-  border-bottom: 2px solid #1890ff;
+  border-bottom: 2px solid var(--primary-color);
 }
 
 .stats-grid {
@@ -918,7 +918,7 @@ onMounted(() => {
 .stat-value {
   font-size: 24px;
   font-weight: 700;
-  color: #409eff;
+  color: var(--primary-color);
   margin-bottom: 6px;
 }
 

@@ -1196,8 +1196,8 @@ onMounted(() => {
 
 .resume-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 6px 16px rgba(64, 158, 255, 0.12);
-  border-color: #409eff;
+  box-shadow: 0 6px 16px rgba(255, 106, 0, 0.12);
+  border-color: var(--primary-color);
 }
 
 .resume-card.is-default {
@@ -1328,7 +1328,7 @@ onMounted(() => {
 }
 
 .add-card:hover {
-  border-color: #409eff;
+  border-color: var(--primary-color);
   background: #f0f7ff;
 }
 
@@ -1341,7 +1341,7 @@ onMounted(() => {
 }
 
 .add-card:hover .add-content {
-  color: #409eff;
+  color: var(--primary-color);
 }
 
 .dynamic-item {
@@ -1372,7 +1372,7 @@ onMounted(() => {
 .preview-header {
   text-align: center;
   padding-bottom: 12px;
-  border-bottom: 2px solid #409eff;
+  border-bottom: 2px solid var(--primary-color);
   margin-bottom: 16px;
 }
 
@@ -1466,7 +1466,7 @@ onMounted(() => {
 
 .item-tech {
   font-size: 12px;
-  color: #409eff;
+  color: var(--primary-color);
   background: #f0f7ff;
   padding: 4px 8px;
   border-radius: 4px;
@@ -1537,7 +1537,7 @@ onMounted(() => {
   padding: 14px;
   background: #f8f9fa;
   border-radius: 8px;
-  border-left: 3px solid #409eff;
+  border-left: 3px solid var(--primary-color);
 }
 
 .advice-header {
@@ -1550,7 +1550,7 @@ onMounted(() => {
 .advice-number {
   width: 28px;
   height: 28px;
-  background: #409eff;
+  background: var(--primary-color);
   color: white;
   border-radius: 50%;
   display: flex;

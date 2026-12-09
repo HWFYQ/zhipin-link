@@ -519,7 +519,7 @@ onMounted(fetchInterviewDetail)
 .card-header-simple .dot {
   width: 6px;
   height: 6px;
-  background: #3b82f6;
+  background: var(--primary-color);
   border-radius: 50%;
 }
 
@@ -568,13 +568,13 @@ onMounted(fetchInterviewDetail)
 }
 
 .timeline-item.completed .timeline-dot { 
-  background: #3b82f6; 
-  border-color: #3b82f6; 
+  background: var(--primary-color); 
+  border-color: var(--primary-color); 
 }
 
 .timeline-item.active .timeline-dot { 
   background: #fff;
-  border-color: #3b82f6; 
+  border-color: var(--primary-color); 
   box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1); 
 }
 
@@ -706,7 +706,7 @@ onMounted(fetchInterviewDetail)
   height: 40px;
   border-radius: 10px;
   background: #f0f7ff;
-  color: #3b82f6;
+  color: var(--primary-color);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -741,7 +741,7 @@ onMounted(fetchInterviewDetail)
 }
 
 .contact-link {
-  color: #3b82f6;
+  color: var(--primary-color);
   text-decoration: underline;
   text-underline-offset: 4px;
   cursor: pointer;
@@ -760,7 +760,7 @@ onMounted(fetchInterviewDetail)
 
 .industry-tag {
   font-size: 12px;
-  color: #3b82f6;
+  color: var(--primary-color);
   background: #eff6ff;
   padding: 2px 8px;
   border-radius: 4px;
@@ -805,7 +805,7 @@ onMounted(fetchInterviewDetail)
   padding: 20px;
   background: #f8fafc;
   border-radius: 12px;
-  border-left: 4px solid #3b82f6;
+  border-left: 4px solid var(--primary-color);
 }
 
 .quote-icon {
@@ -813,7 +813,7 @@ onMounted(fetchInterviewDetail)
   top: -10px;
   left: 10px;
   font-size: 20px;
-  color: #3b82f6;
+  color: var(--primary-color);
   background: #fff;
   padding: 2px;
 }

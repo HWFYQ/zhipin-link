@@ -448,8 +448,8 @@ onMounted(() => {
   filter: brightness(1.05);
 }
 
-.stat-box.total-bg { background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%); }
-.stat-box.today-bg { background: linear-gradient(135deg, #409eff 0%, #79bbff 100%); }
+.stat-box.total-bg { background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%); }
+.stat-box.today-bg { background: linear-gradient(135deg, var(--primary-color) 0%, #ffb580 100%); }
 .stat-box.pending-bg { background: linear-gradient(135deg, #e6a23c 0%, #f5c563 100%); }
 .stat-box.hired-bg { background: linear-gradient(135deg, #67c23a 0%, #85ce61 100%); }
 
@@ -502,7 +502,7 @@ onMounted(() => {
   transition: color 0.2s;
 }
 .header-tip:hover {
-  color: #409eff;
+  color: var(--primary-color);
 }
 
 .trend-chart {
@@ -535,7 +535,7 @@ onMounted(() => {
 
 .trend-fill {
   height: 100%;
-  background: #409eff;
+  background: var(--primary-color);
   border-radius: 10px;
   transition: width 0.3s ease;
 }
@@ -698,7 +698,7 @@ onMounted(() => {
 .ranking-count {
   font-size: 16px;
   font-weight: bold;
-  color: #409eff;
+  color: var(--primary-color);
 }
 
 .ranking-label {
@@ -745,7 +745,7 @@ onMounted(() => {
   width: 100%;
   height: 100%;
   border-radius: 50%;
-  background: conic-gradient(from 0deg, #409eff 0deg, #79bbff 180deg, transparent 180deg);
+  background: conic-gradient(from 0deg, var(--primary-color) 0deg, #ffb580 180deg, transparent 180deg);
   transform-origin: center;
   transition: transform 0.8s ease;
 }

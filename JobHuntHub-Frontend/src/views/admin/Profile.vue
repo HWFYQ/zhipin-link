@@ -463,8 +463,8 @@ onMounted(() => {
   filter: brightness(1.05);
 }
 
-.mini-stat.users-bg { background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%); }
-.mini-stat.jobs-bg { background: linear-gradient(135deg, #409eff 0%, #79bbff 100%); }
+.mini-stat.users-bg { background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%); }
+.mini-stat.jobs-bg { background: linear-gradient(135deg, var(--primary-color) 0%, #ffb580 100%); }
 .mini-stat.companies-bg { background: linear-gradient(135deg, #e6a23c 0%, #f5c563 100%); }
 .mini-stat.logins-bg { background: linear-gradient(135deg, #f56c6c 0%, #f89898 100%); }
 
@@ -492,8 +492,8 @@ onMounted(() => {
   flex-shrink: 0;
 }
 
-.stat-icon.users { background: #409eff; }
-.stat-icon.jobs { background: #409eff; }
+.stat-icon.users { background: var(--primary-color); }
+.stat-icon.jobs { background: var(--primary-color); }
 .stat-icon.companies { background: #e6a23c; }
 .stat-icon.logins { background: #f56c6c; }
 

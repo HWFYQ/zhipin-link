@@ -248,7 +248,7 @@ const goToDashboard = () => {
 
 /* 英雄区域 */
 .hero-section {
-  background: linear-gradient(135deg, #e8f4f8 0%, #f0e8f5 50%, #fce8f3 100%);
+  background: #f7f3ee;
   color: #2c3e50;
   padding: 120px 0 100px;
   min-height: 720px;
@@ -267,8 +267,8 @@ const goToDashboard = () => {
   opacity: 0.4;
   background-image:
     url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C92AC' fill-opacity='0.15'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"),
-    radial-gradient(circle at 20% 50%, rgba(147,197,253,0.2) 0%, transparent 50%),
-    radial-gradient(circle at 80% 80%, rgba(196,181,253,0.15) 0%, transparent 50%);
+    radial-gradient(circle at 20% 50%, rgba(255, 210, 179,0.2) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 225, 204,0.15) 0%, transparent 50%);
   z-index: 0;
 }
 
@@ -292,15 +292,15 @@ const goToDashboard = () => {
   align-items: center;
   gap: 8px;
   padding: 8px 20px;
-  background: rgba(147,197,253,0.2);
+  background: rgba(255, 210, 179,0.2);
   backdrop-filter: blur(10px);
   border-radius: 30px;
   font-size: 14px;
   font-weight: 500;
   margin-bottom: 24px;
   animation: fadeIn 0.6s ease-out forwards;
-  border: 1px solid rgba(147,197,253,0.3);
-  color: #3b82f6;
+  border: 1px solid rgba(255, 210, 179,0.3);
+  color: var(--primary-color);
 }
 
 .hero-title {
@@ -317,7 +317,7 @@ const goToDashboard = () => {
 
 .title-highlight {
   display: block;
-  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #ec4899 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 50%, var(--accent-color) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -357,28 +357,28 @@ const goToDashboard = () => {
 }
 
 .primary-btn {
-  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   color: white;
-  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.2);
 }
 
 .primary-btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
-  background: linear-gradient(135deg, #5558e3 0%, #7c4ee8 100%);
+  
+  box-shadow: 0 8px 20px rgba(255, 106, 0, 0.3);
+  background: var(--primary-hover);
 }
 
 .secondary-btn {
-  background: rgba(147,197,253,0.15);
+  background: rgba(255, 210, 179,0.15);
   backdrop-filter: blur(10px);
-  color: #3b82f6;
-  border: 1px solid rgba(147,197,253,0.3);
+  color: var(--primary-color);
+  border: 1px solid rgba(255, 210, 179,0.3);
 }
 
 .secondary-btn:hover {
-  background: rgba(147,197,253,0.25);
-  transform: translateY(-4px);
-  border-color: rgba(147,197,253,0.4);
+  background: rgba(255, 210, 179,0.25);
+  
+  border-color: rgba(255, 210, 179,0.4);
 }
 
 .hero-stats {
@@ -420,13 +420,13 @@ const goToDashboard = () => {
   max-width: 500px;
   border-radius: var(--border-radius-xl);
   overflow: hidden;
-  box-shadow: 0 20px 60px rgba(99, 102, 241, 0.15);
-  transform: perspective(1000px) rotateY(-5deg);
+  box-shadow: 0 20px 60px rgba(255, 106, 0, 0.15);
+  
   transition: var(--transition-slow);
 }
 
 .image-wrapper:hover {
-  transform: perspective(1000px) rotateY(0deg) scale(1.02);
+  
 }
 
 .hero-img {
@@ -439,7 +439,7 @@ const goToDashboard = () => {
 .image-decoration {
   position: absolute;
   border-radius: 50%;
-  background: linear-gradient(135deg, rgba(147,197,253,0.3), rgba(196,181,253,0.3));
+  background: linear-gradient(135deg, rgba(255, 210, 179,0.3), rgba(255, 225, 204,0.3));
   backdrop-filter: blur(10px);
 }
 
@@ -495,7 +495,7 @@ const goToDashboard = () => {
   transform: translateX(-50%);
   width: 60px;
   height: 4px;
-  background: linear-gradient(135deg, #93c5fd 0%, #c4b5fd 100%);
+  background: var(--primary-color);
   border-radius: 2px;
 }
 
@@ -515,9 +515,9 @@ const goToDashboard = () => {
   background: white;
   padding: 0;
   border-radius: var(--border-radius-xl);
-  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.08);
+  box-shadow: 0 2px 8px rgba(255, 106, 0, 0.08);
   transition: var(--transition-normal);
-  border: 1px solid rgba(147, 197, 253, 0.2);
+  border: 1px solid rgba(255, 210, 179, 0.2);
   overflow: hidden;
   position: relative;
 }
@@ -529,15 +529,15 @@ const goToDashboard = () => {
   left: 0;
   right: 0;
   height: 100%;
-  background: linear-gradient(135deg, rgba(147,197,253,0.05), rgba(196,181,253,0.05));
+  background: linear-gradient(135deg, rgba(255, 210, 179,0.05), rgba(255, 225, 204,0.05));
   opacity: 0;
   transition: opacity 0.3s ease;
   z-index: 0;
 }
 
 .feature-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 8px 24px rgba(99, 102, 241, 0.12);
+  
+  box-shadow: 0 8px 24px rgba(255, 106, 0, 0.12);
 }
 
 .feature-card:hover::before {
@@ -572,12 +572,12 @@ const goToDashboard = () => {
   margin: -32px auto 20px;
   position: relative;
   z-index: 1;
-  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.15);
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.15);
   transition: var(--transition-normal);
 }
 
 .feature-icon-wrapper.primary {
-  background: linear-gradient(135deg, #93c5fd 0%, #a5b4fc 100%);
+  background: linear-gradient(135deg, #ffd2b3 0%, #ffb580 100%);
   color: white;
 }
 
@@ -597,7 +597,7 @@ const goToDashboard = () => {
 }
 
 .feature-card:hover .feature-icon-wrapper {
-  transform: scale(1.1) rotate(5deg);
+  
 }
 
 .feature-title {
@@ -644,7 +644,7 @@ const goToDashboard = () => {
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, rgba(147,197,253,0.85), rgba(196,181,253,0.8));
+  background: linear-gradient(135deg, rgba(255, 210, 179,0.85), rgba(255, 225, 204,0.8));
   backdrop-filter: blur(2px);
 }
 
@@ -708,7 +708,7 @@ const goToDashboard = () => {
 }
 
 .step-card:hover {
-  transform: translateY(-10px);
+  
   background: rgba(255,255,255,0.3);
 }
 
@@ -725,13 +725,13 @@ const goToDashboard = () => {
   align-items: center;
   justify-content: center;
   margin: 0 auto 20px;
-  color: #6366f1;
-  box-shadow: 0 4px 12px rgba(99,102,241,0.15);
+  color: var(--primary-color);
+  box-shadow: 0 4px 12px rgba(255,106,0,0.15);
   transition: var(--transition-normal);
 }
 
 .step-card:hover .step-icon {
-  transform: scale(1.1) rotate(5deg);
+  
 }
 
 .step-number {
@@ -775,14 +775,14 @@ const goToDashboard = () => {
   font-weight: 600;
   border-radius: 50px;
   background: white;
-  color: #6366f1;
+  color: var(--primary-color);
   border: none;
   box-shadow: 0 6px 20px rgba(255,255,255,0.3);
   transition: var(--transition-normal);
 }
 
 .start-btn:hover {
-  transform: translateY(-4px);
+  
   box-shadow: 0 10px 30px rgba(255,255,255,0.4);
   background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
 }

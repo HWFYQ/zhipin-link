@@ -483,7 +483,7 @@ const handleActionClick = (path) => {
   transition: all 0.3s ease;
 }
 
-.primary-card .stat-icon { background: linear-gradient(135deg, #409eff, #66b1ff); }
+.primary-card .stat-icon { background: linear-gradient(135deg, var(--primary-color), var(--primary-hover)); }
 .success-card .stat-icon { background: linear-gradient(135deg, #5ce1e6, #2dccd3); }
 .warning-card .stat-icon { background: linear-gradient(135deg, #ffa751, #ffe259); }
 .danger-card .stat-icon { background: linear-gradient(135deg, #ff6b95, #ff758c); }

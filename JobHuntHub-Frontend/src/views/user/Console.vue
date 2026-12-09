@@ -556,7 +556,7 @@ const getFileColor = (type) => {
   flex-shrink: 0;
 }
 
-.primary-stat .stat-icon-wrapper { background: linear-gradient(135deg, #409eff, #66b1ff); }
+.primary-stat .stat-icon-wrapper { background: linear-gradient(135deg, var(--primary-color), var(--primary-hover)); }
 .success-stat .stat-icon-wrapper { background: linear-gradient(135deg, #5ce1e6, #2dccd3); }
 .warning-stat .stat-icon-wrapper { background: linear-gradient(135deg, #ffa751, #ffe259); }
 .danger-stat .stat-icon-wrapper { background: linear-gradient(135deg, #ff6b95, #ff758c); }

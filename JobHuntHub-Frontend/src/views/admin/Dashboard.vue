@@ -498,14 +498,14 @@ onMounted(() => {
 }
 
 .welcome-banner {
-  background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   border-radius: 12px;
   padding: 24px 32px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   color: #fff;
-  box-shadow: 0 4px 12px rgba(64, 158, 255, 0.3);
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.3);
 }
 
 .welcome-content h2 {
@@ -577,7 +577,7 @@ onMounted(() => {
 }
 
 .popover-row .success {
-  color: #409eff;
+  color: var(--primary-color);
   font-weight: 600;
 }
 
@@ -606,8 +606,8 @@ onMounted(() => {
   filter: brightness(1.05);
 }
 
-.stat-box.user-bg { background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%); }
-.stat-box.company-bg { background: linear-gradient(135deg, #409eff 0%, #79bbff 100%); }
+.stat-box.user-bg { background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%); }
+.stat-box.company-bg { background: linear-gradient(135deg, var(--primary-color) 0%, #ffb580 100%); }
 .stat-box.job-bg { background: linear-gradient(135deg, #e6a23c 0%, #f5c563 100%); }
 .stat-box.app-bg { background: linear-gradient(135deg, #909399 0%, #b3b8bd 100%); }
 
@@ -650,8 +650,8 @@ onMounted(() => {
 }
 
 .stat-badge.positive {
-  color: #409eff;
-  background: rgba(64, 158, 255, 0.1);
+  color: var(--primary-color);
+  background: rgba(255, 106, 0, 0.1);
 }
 
 .pop-detail p {
@@ -663,7 +663,7 @@ onMounted(() => {
 }
 
 .pop-detail .warn { color: #e6a23c; font-weight: 600; }
-.pop-detail .ok { color: #409eff; font-weight: 600; }
+.pop-detail .ok { color: var(--primary-color); font-weight: 600; }
 
 @media (max-width: 576px) {
   .stats-grid { max-width: 100%; }
@@ -781,7 +781,7 @@ onMounted(() => {
 
 .ranking-index.rank-1 { background: #f56c6c; }
 .ranking-index.rank-2 { background: #e6a23c; }
-.ranking-index.rank-3 { background: #409eff; }
+.ranking-index.rank-3 { background: var(--primary-color); }
 .ranking-index:not(.rank-1):not(.rank-2):not(.rank-3) {
   background: #909399;
 }
@@ -812,7 +812,7 @@ onMounted(() => {
 .ranking-count {
   font-size: 18px;
   font-weight: 700;
-  color: #409eff;
+  color: var(--primary-color);
   flex-shrink: 0;
 }
 
@@ -879,7 +879,7 @@ onMounted(() => {
 }
 
 .todo-item:hover .todo-arrow {
-  color: #409eff;
+  color: var(--primary-color);
   transform: translateX(3px);
 }
 
@@ -903,7 +903,7 @@ onMounted(() => {
 }
 
 .action-item:hover {
-  background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   color: #fff;
   transform: translateY(-2px);
 }

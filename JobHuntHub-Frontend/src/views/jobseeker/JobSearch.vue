@@ -1,7 +1,5 @@
 <template>
   <div class="job-search">
-    <IntelligentSearch @search="handleIntelligentSearch" />
-
     <el-card class="search-card">
       <el-input
         v-model="searchParams.keyword"
@@ -383,7 +381,6 @@ import { ElMessage, ElMessageBox } from 'element-plus'
 import { Search, Star, StarFilled, RefreshLeft, Clock } from '@element-plus/icons-vue'
 import { getJobPageApi, getJobDetailApi, addFavoriteApi, removeFavoriteApi, applyJobApi } from '@/api/job'
 import { getMyResumesApi } from '@/api/resume'
-import IntelligentSearch from '@/components/ai/IntelligentSearch.vue'
 
 const router = useRouter()
 
@@ -491,35 +488,6 @@ const handleSearch = () => {
   }
 
   fetchJobs()
-}
-
-const handleIntelligentSearch = (searchResult) => {
-  if (searchResult.keywords && searchResult.keywords.length > 0) {
-    searchParams.keyword = searchResult.keywords.join(' ')
-  }
-
-  if (searchResult.location) {
-    searchParams.location = searchResult.location
-  }
-
-  if (searchResult.salaryRange) {
-    const match = searchResult.salaryRange.match(/(\d+)k?-(\d+)k?/i)
-    if (match) {
-      searchParams.salaryMin = parseInt(match[1])
-      searchParams.salaryMax = parseInt(match[2])
-      salaryRange.value = [searchParams.salaryMin, searchParams.salaryMax]
-    }
-  }
-
-  if (searchResult.experience) {
-    searchParams.experience = searchResult.experience
-  }
-
-  if (searchResult.education) {
-    searchParams.education = searchResult.education
-  }
-
-  handleSearch()
 }
 
 const handleSalaryChange = () => {
@@ -716,8 +684,7 @@ onMounted(() => {
 
 .search-card {
   margin-bottom: 16px;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border-radius: 6px;
 }
 
 .search-card :deep(.el-card__body) {
@@ -731,7 +698,7 @@ onMounted(() => {
 }
 
 .search-card :deep(.el-input-group__append) {
-  background: #409eff;
+  background: var(--primary-color);
   border: none;
   width: 100px;
   border-radius: 0 24px 24px 0;
@@ -748,8 +715,7 @@ onMounted(() => {
 
 .filter-card {
   margin-bottom: 16px;
-  border-radius: 8px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  border-radius: 6px;
 }
 
 .filter-card :deep(.el-card__body) {
@@ -784,14 +750,13 @@ onMounted(() => {
 .salary-display {
   text-align: center;
   font-size: 14px;
-  color: #409eff;
+  color: var(--primary-color);
   font-weight: 600;
   margin-top: 8px;
 }
 
 .result-card {
-  border-radius: 8px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  border-radius: 6px;
 }
 
 .result-header {
@@ -806,7 +771,7 @@ onMounted(() => {
 }
 
 .result-count strong {
-  color: #409eff;
+  color: var(--primary-color);
   font-size: 18px;
 }
 
@@ -817,24 +782,22 @@ onMounted(() => {
 .job-item {
   display: flex;
   gap: 14px;
-  padding: 14px;
-  background: #fafafa;
-  border-radius: 8px;
-  margin-bottom: 10px;
+  padding: 18px 0;
+  background: transparent;
+  border-radius: 0;
+  margin-bottom: 0;
   cursor: pointer;
-  transition: all 0.3s ease;
-  border: 2px solid transparent;
+  transition: background 0.15s ease;
+  border: none;
+  border-bottom: 1px solid var(--border-color-light);
 }
 
 .job-item:hover {
-  background: white;
-  box-shadow: 0 4px 16px rgba(64, 158, 255, 0.15);
-  border-color: #409eff;
-  transform: translateY(-2px);
+  background: var(--bg-soft);
 }
 
 .job-item:last-child {
-  margin-bottom: 0;
+  border-bottom: none;
 }
 
 .job-logo {
@@ -876,7 +839,7 @@ onMounted(() => {
 .job-salary {
   font-size: 18px;
   font-weight: 700;
-  color: #f5576c;
+  color: var(--accent-color);
   flex-shrink: 0;
 }
 
@@ -943,8 +906,7 @@ onMounted(() => {
 
 .sidebar-card {
   margin-bottom: 16px;
-  border-radius: 8px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  border-radius: 6px;
 }
 
 .sidebar-title {
@@ -965,8 +927,8 @@ onMounted(() => {
 }
 
 .hot-tag:hover {
-  transform: scale(1.05);
-  box-shadow: 0 2px 8px rgba(64, 158, 255, 0.3);
+  
+  box-shadow: 0 2px 8px rgba(255, 106, 0, 0.3);
 }
 
 .company-list {
@@ -979,16 +941,17 @@ onMounted(() => {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 12px;
-  background: #f8f9fa;
-  border-radius: 8px;
+  padding: 12px 0;
+  background: transparent;
+  border-radius: 0;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: background 0.15s ease;
+  border-bottom: 1px solid var(--border-color-light);
 }
 
 .company-item:hover {
-  background: #e8f4ff;
-  transform: translateX(4px);
+  background: var(--primary-light);
+  
 }
 
 .company-logo {
@@ -1034,18 +997,19 @@ onMounted(() => {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 8px 12px;
-  background: #f8f9fa;
-  border-radius: 6px;
+  padding: 10px 0;
+  background: transparent;
+  border-radius: 0;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: background 0.15s ease;
   font-size: 13px;
   color: #666;
+  border-bottom: 1px solid var(--border-color-light);
 }
 
 .history-item:hover {
-  background: #e8f4ff;
-  color: #409eff;
+  background: var(--primary-light);
+  color: var(--primary-color);
 }
 
 .job-detail-drawer {
@@ -1082,7 +1046,7 @@ onMounted(() => {
 .drawer-salary {
   font-size: 28px;
   font-weight: 700;
-  color: #f5576c;
+  color: var(--accent-color);
   margin-bottom: 16px;
 }
 

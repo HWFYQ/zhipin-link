@@ -658,7 +658,7 @@ onMounted(() => {
   transition: all 0.3s ease;
   cursor: pointer;
   height: 100%;
-  border-left: 4px solid #409eff;
+  border-left: 4px solid var(--primary-color);
 }
 
 .stat-card:hover {
@@ -676,7 +676,7 @@ onMounted(() => {
   font-size: 14px;
   color: white;
   flex-shrink: 0;
-  background-color: #409eff;
+  background-color: var(--primary-color);
 }
 
 .stat-content {
@@ -713,13 +713,13 @@ onMounted(() => {
   align-items: center;
   gap: 10px;
   padding: 10px;
-  background: #409eff;
+  background: var(--primary-color);
   border-radius: 8px;
   transition: all 0.3s ease;
 }
 
 .achievement-item:hover {
-  background: #66b1ff;
+  background: var(--primary-hover);
   transform: translateX(4px);
 }
 
@@ -733,7 +733,7 @@ onMounted(() => {
   font-size: 20px;
   color: white;
   flex-shrink: 0;
-  background-color: #409eff;
+  background-color: var(--primary-color);
 }
 
 .achievement-info {
@@ -834,7 +834,7 @@ onMounted(() => {
 .overall-score {
   text-align: center;
   padding: 20px;
-  background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   border-radius: 8px;
   color: white;
   min-width: 120px;
@@ -897,6 +897,6 @@ onMounted(() => {
 .analysis-list li .el-icon {
   margin-top: 2px;
   flex-shrink: 0;
-  color: #409eff;
+  color: var(--primary-color);
 }
 </style>

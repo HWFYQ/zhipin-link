@@ -895,12 +895,12 @@ onMounted(() => {
 }
 
 .mini-stat-card.total-card {
-  background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%);
-  box-shadow: 0 2px 8px rgba(64, 158, 255, 0.3);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+  box-shadow: 0 2px 8px rgba(255, 106, 0, 0.3);
 }
 
 .mini-stat-card.total-card:hover {
-  box-shadow: 0 6px 16px rgba(64, 158, 255, 0.4);
+  box-shadow: 0 6px 16px rgba(255, 106, 0, 0.4);
 }
 
 .mini-stat-card.pending-card {
@@ -913,12 +913,12 @@ onMounted(() => {
 }
 
 .mini-stat-card.confirmed-card {
-  background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%);
-  box-shadow: 0 2px 8px rgba(64, 158, 255, 0.3);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+  box-shadow: 0 2px 8px rgba(255, 106, 0, 0.3);
 }
 
 .mini-stat-card.confirmed-card:hover {
-  box-shadow: 0 6px 16px rgba(64, 158, 255, 0.4);
+  box-shadow: 0 6px 16px rgba(255, 106, 0, 0.4);
 }
 
 .mini-stat-card.completed-card {
@@ -1112,7 +1112,7 @@ onMounted(() => {
 .question-number {
   font-size: 14px;
   font-weight: 600;
-  color: #409eff;
+  color: var(--primary-color);
   min-width: 30px;
   flex-shrink: 0;
 }

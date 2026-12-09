@@ -783,7 +783,7 @@ onMounted(() => {
 .job-salary {
   font-size: 28px;
   font-weight: 700;
-  color: #f5576c;
+  color: var(--accent-color);
   flex-shrink: 0;
 }
 
@@ -806,7 +806,7 @@ onMounted(() => {
 }
 
 .meta-item .el-icon {
-  color: #409eff;
+  color: var(--primary-color);
   font-size: 14px;
 }
 
@@ -828,7 +828,7 @@ onMounted(() => {
 }
 
 .stat-item .el-icon {
-  color: #409eff;
+  color: var(--primary-color);
   font-size: 14px;
 }
 
@@ -882,7 +882,7 @@ onMounted(() => {
 .benefit-item:hover {
   background: #e6f4ff;
   border-color: #91caff;
-  color: #409eff;
+  color: var(--primary-color);
   transform: translateY(-1px);
 }
 
@@ -925,7 +925,7 @@ onMounted(() => {
 }
 
 .section-title .el-icon {
-  color: #409eff;
+  color: var(--primary-color);
   font-size: 18px;
 }
 
@@ -1027,7 +1027,7 @@ onMounted(() => {
 .job-salary-text {
   font-size: 16px;
   font-weight: 700;
-  color: #f5576c;
+  color: var(--accent-color);
   margin-bottom: 4px;
 }
 
@@ -1104,7 +1104,7 @@ onMounted(() => {
 }
 
 .company-info-item .el-icon {
-  color: #409eff;
+  color: var(--primary-color);
   font-size: 16px;
 }
 
@@ -1140,7 +1140,7 @@ onMounted(() => {
   color: #333;
   margin: 0 0 16px 0;
   padding-bottom: 12px;
-  border-bottom: 2px solid #409eff;
+  border-bottom: 2px solid var(--primary-color);
 }
 
 .preview-header {
@@ -1167,15 +1167,15 @@ onMounted(() => {
 }
 
 .resume-item-card:hover {
-  border-color: #409eff;
-  box-shadow: 0 2px 8px rgba(64, 158, 255, 0.1);
+  border-color: var(--primary-color);
+  box-shadow: 0 2px 8px rgba(255, 106, 0, 0.1);
   transform: translateX(2px);
 }
 
 .resume-item-card.selected {
-  border-color: #409eff;
+  border-color: var(--primary-color);
   background: #f0f9ff;
-  box-shadow: 0 2px 12px rgba(64, 158, 255, 0.15);
+  box-shadow: 0 2px 12px rgba(255, 106, 0, 0.15);
 }
 
 .resume-card-content {
@@ -1241,7 +1241,7 @@ onMounted(() => {
   color: #333;
   margin: 0 0 12px 0;
   padding-left: 8px;
-  border-left: 3px solid #409eff;
+  border-left: 3px solid var(--primary-color);
 }
 
 .info-row {
@@ -1286,7 +1286,7 @@ onMounted(() => {
 
 .preview-loading .el-icon {
   font-size: 32px;
-  color: #409eff;
+  color: var(--primary-color);
 }
 
 .resume-item {
@@ -1298,7 +1298,7 @@ onMounted(() => {
 }
 
 .resume-item:hover {
-  border-color: #409eff;
+  border-color: var(--primary-color);
   background: #f0f9ff;
 }
 

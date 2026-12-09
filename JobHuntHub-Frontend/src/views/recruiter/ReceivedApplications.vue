@@ -966,8 +966,8 @@ onMounted(() => {
 }
 
 .mini-stat-card.total-card {
-  background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%);
-  box-shadow: 0 2px 6px rgba(64, 158, 255, 0.3);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+  box-shadow: 0 2px 6px rgba(255, 106, 0, 0.3);
 }
 
 .mini-stat-card.pending-card {
@@ -976,17 +976,17 @@ onMounted(() => {
 }
 
 .mini-stat-card.screening-card {
-  background: linear-gradient(135deg, #409eff 0%, #79bbff 100%);
-  box-shadow: 0 2px 6px rgba(64, 158, 255, 0.3);
+  background: linear-gradient(135deg, var(--primary-color) 0%, #ffb580 100%);
+  box-shadow: 0 2px 6px rgba(255, 106, 0, 0.3);
 }
 
 .mini-stat-card.interview-card {
-  background: linear-gradient(135deg, #409eff 0%, #79bbff 100%);
-  box-shadow: 0 2px 6px rgba(64, 158, 255, 0.3);
+  background: linear-gradient(135deg, var(--primary-color) 0%, #ffb580 100%);
+  box-shadow: 0 2px 6px rgba(255, 106, 0, 0.3);
 }
 
 .mini-stat-card.hired-card {
-  background: linear-gradient(135deg, #337ecc 0%, #409eff 100%);
+  background: linear-gradient(135deg, #337ecc 0%, var(--primary-color) 100%);
   box-shadow: 0 2px 6px rgba(51, 126, 204, 0.3);
 }
 
@@ -1159,7 +1159,7 @@ onMounted(() => {
   color: #333;
   margin: 0 0 12px 0;
   padding-bottom: 6px;
-  border-bottom: 2px solid #409eff;
+  border-bottom: 2px solid var(--primary-color);
 }
 
 .section-item {
@@ -1247,7 +1247,7 @@ onMounted(() => {
 .candidate-rank {
   font-size: 20px;
   font-weight: bold;
-  color: #409eff;
+  color: var(--primary-color);
   min-width: 60px;
 }
 

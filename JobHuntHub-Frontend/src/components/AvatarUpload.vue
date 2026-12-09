@@ -195,7 +195,7 @@ const handleAvatarError = (error) => {
 }
 
 .avatar-container:hover {
-  border-color: #409eff;
+  border-color: var(--primary-color);
 }
 
 .avatar {
@@ -288,6 +288,6 @@ const handleAvatarError = (error) => {
 }
 
 .avatar-uploader :deep(.el-upload):hover {
-  border-color: #409eff;
+  border-color: var(--primary-color);
 }
 </style>

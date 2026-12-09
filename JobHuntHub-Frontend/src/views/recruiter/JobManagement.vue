@@ -896,17 +896,17 @@ onMounted(() => {
 }
 
 .mini-stat-card.total-card {
-  background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%);
-  box-shadow: 0 2px 8px rgba(64, 158, 255, 0.3);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+  box-shadow: 0 2px 8px rgba(255, 106, 0, 0.3);
 }
 
 .mini-stat-card.total-card:hover {
-  box-shadow: 0 6px 16px rgba(64, 158, 255, 0.4);
+  box-shadow: 0 6px 16px rgba(255, 106, 0, 0.4);
 }
 
 .mini-stat-card.active-card {
-  background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%);
-  box-shadow: 0 2px 8px rgba(64, 158, 255, 0.3);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+  box-shadow: 0 2px 8px rgba(255, 106, 0, 0.3);
 }
 
 .mini-stat-card.active-card:hover {
@@ -1141,7 +1141,7 @@ onMounted(() => {
   padding: 16px;
   background: #f5f7fa;
   border-radius: 8px;
-  border-left: 4px solid #409eff;
+  border-left: 4px solid var(--primary-color);
 }
 
 .result-section[data-type="success"] {

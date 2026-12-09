@@ -458,7 +458,7 @@ onMounted(() => {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
-.stat-card.jobs { border-left-color: #409eff; }
+.stat-card.jobs { border-left-color: var(--primary-color); }
 .stat-card.applications { border-left-color: #67c23a; }
 .stat-card.interviews { border-left-color: #e6a23c; }
 .stat-card.company { border-left-color: #f56c6c; }
@@ -475,7 +475,7 @@ onMounted(() => {
   flex-shrink: 0;
 }
 
-.stat-card.jobs .stat-icon { background: #409eff; }
+.stat-card.jobs .stat-icon { background: var(--primary-color); }
 .stat-card.applications .stat-icon { background: #67c23a; }
 .stat-card.interviews .stat-icon { background: #e6a23c; }
 .stat-card.company .stat-icon { background: #f56c6c; }
@@ -551,7 +551,7 @@ onMounted(() => {
 
 .bar {
   width: 60%;
-  background: #409eff;
+  background: var(--primary-color);
   border-radius: 6px 6px 0 0;
   position: relative;
   transition: all 0.3s ease;
@@ -559,7 +559,7 @@ onMounted(() => {
 }
 
 .bar:hover {
-  background: #66b1ff;
+  background: var(--primary-hover);
   transform: scaleY(1.05);
 }
 
@@ -598,7 +598,7 @@ onMounted(() => {
 
 .hot-job-item:hover {
   background: white;
-  border-color: #409eff;
+  border-color: var(--primary-color);
   transform: translateX(4px);
 }
 
@@ -674,7 +674,7 @@ onMounted(() => {
 }
 
 .stat-item .el-icon {
-  color: #409eff;
+  color: var(--primary-color);
 }
 
 .pending-card {
@@ -763,7 +763,7 @@ onMounted(() => {
 
 .application-item:hover {
   background: white;
-  border-color: #409eff;
+  border-color: var(--primary-color);
   transform: translateX(4px);
 }
 

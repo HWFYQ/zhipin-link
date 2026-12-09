@@ -485,8 +485,8 @@ onMounted(() => {
   flex-shrink: 0;
 }
 
-.stat-icon.total { background: #409eff; }
-.stat-icon.active { background: #409eff; }
+.stat-icon.total { background: var(--primary-color); }
+.stat-icon.active { background: var(--primary-color); }
 .stat-icon.closed { background: #e6a23c; }
 
 .stat-content {
@@ -577,7 +577,7 @@ onMounted(() => {
 .similar-job-item .job-salary {
   font-size: 14px;
   font-weight: 600;
-  color: #f5576c;
+  color: var(--accent-color);
 }
 
 .tips-content {
@@ -599,7 +599,7 @@ onMounted(() => {
   top: 8px;
   width: 4px;
   height: 4px;
-  background: #409eff;
+  background: var(--primary-color);
   border-radius: 50%;
 }
 
@@ -648,8 +648,8 @@ onMounted(() => {
 
 .job-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(64, 158, 255, 0.15);
-  border-color: #409eff;
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.15);
+  border-color: var(--primary-color);
 }
 
 .job-card.disabled {
@@ -714,7 +714,7 @@ onMounted(() => {
 .job-salary {
   font-size: 18px;
   font-weight: 700;
-  color: #f5576c;
+  color: var(--accent-color);
   margin-bottom: 10px;
 }
 

@@ -117,8 +117,8 @@ const handleJobClick = (job) => {
 
 .result-alert {
   margin-bottom: 12px;
-  background-color: rgba(64, 158, 255, 0.1);
-  border: 1px solid rgba(64, 158, 255, 0.2);
+  background-color: rgba(255, 106, 0, 0.1);
+  border: 1px solid rgba(255, 106, 0, 0.2);
 }
 
 .result-content {
@@ -151,8 +151,8 @@ const handleJobClick = (job) => {
 
 .job-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(64, 158, 255, 0.15);
-  border-color: #409eff;
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.15);
+  border-color: var(--primary-color);
 }
 
 .job-header {
@@ -192,7 +192,7 @@ const handleJobClick = (job) => {
 
 .match-reason {
   font-size: 13px;
-  color: #409eff;
+  color: var(--primary-color);
   background: #f0f7ff;
   padding: 8px;
   border-radius: 4px;

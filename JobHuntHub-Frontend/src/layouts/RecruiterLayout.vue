@@ -239,7 +239,7 @@ onUnmounted(() => {
   font-weight: 600;
   color: #333;
   margin: 0;
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -263,13 +263,13 @@ onUnmounted(() => {
 }
 
 .sidebar-menu :deep(.el-menu-item:hover) {
-  background: rgba(24, 144, 255, 0.08);
+  background: rgba(255, 106, 0, 0.08);
 }
 
 .sidebar-menu :deep(.el-menu-item.is-active) {
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   color: white;
-  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.3);
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.3);
 }
 
 .sidebar-menu :deep(.el-menu-item.is-active .el-icon) {
@@ -319,13 +319,13 @@ onUnmounted(() => {
   width: 56px;
   height: 56px;
   z-index: 999;
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   border: none;
-  box-shadow: 0 6px 20px rgba(24, 144, 255, 0.4);
+  box-shadow: 0 6px 20px rgba(255, 106, 0, 0.4);
 }
 
 .mobile-menu-btn:hover {
-  box-shadow: 0 8px 24px rgba(24, 144, 255, 0.5);
+  box-shadow: 0 8px 24px rgba(255, 106, 0, 0.5);
   transform: translateY(-2px);
 }
 
@@ -376,7 +376,7 @@ onUnmounted(() => {
 }
 
 .close-icon:hover {
-  color: #1890ff;
+  color: var(--primary-color);
 }
 
 .mobile-menu {

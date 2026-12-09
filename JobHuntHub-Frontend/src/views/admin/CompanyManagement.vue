@@ -658,8 +658,8 @@ onMounted(() => {
   filter: brightness(1.05);
 }
 
-.stat-box.total-bg { background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%); }
-.stat-box.certified-bg { background: linear-gradient(135deg, #409eff 0%, #79bbff 100%); }
+.stat-box.total-bg { background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%); }
+.stat-box.certified-bg { background: linear-gradient(135deg, var(--primary-color) 0%, #ffb580 100%); }
 .stat-box.pending-bg { background: linear-gradient(135deg, #e6a23c 0%, #f5c563 100%); }
 .stat-box.rejected-bg { background: linear-gradient(135deg, #f56c6c 0%, #f89898 100%); }
 

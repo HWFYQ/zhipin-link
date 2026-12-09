@@ -117,7 +117,7 @@ const goBack = async () => {
 <style scoped>
 .not-found-page {
   min-height: 100vh;
-  background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -154,8 +154,8 @@ const goBack = async () => {
   gap: 10px;
   font-size: 120px;
   font-weight: 900;
-  color: #409eff;
-  text-shadow: 0 5px 15px rgba(64, 158, 255, 0.3);
+  color: var(--primary-color);
+  text-shadow: 0 5px 15px rgba(255, 106, 0, 0.3);
 }
 
 .number-404 span {
@@ -257,10 +257,10 @@ const goBack = async () => {
 }
 
 .link-item:hover {
-  background: #409eff;
+  background: var(--primary-color);
   color: white;
   transform: translateY(-5px);
-  box-shadow: 0 10px 30px rgba(64, 158, 255, 0.3);
+  box-shadow: 0 10px 30px rgba(255, 106, 0, 0.3);
 }
 
 .link-item .el-icon {

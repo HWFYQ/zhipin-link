@@ -299,18 +299,18 @@ const handleUserCommand = async (command) => {
 }
 
 .logo-link:hover {
-  transform: translateY(-2px);
+  
 }
 
 .logo-icon-wrapper {
   width: 44px;
   height: 44px;
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   border-radius: 10px;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.3);
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.3);
   position: relative;
   overflow: hidden;
   transition: all 0.3s ease;
@@ -333,8 +333,8 @@ const handleUserCommand = async (command) => {
 }
 
 .logo-link:hover .logo-icon-wrapper {
-  box-shadow: 0 6px 16px rgba(24, 144, 255, 0.4);
-  transform: rotate(-5deg) scale(1.05);
+  box-shadow: 0 6px 16px rgba(255, 106, 0, 0.4);
+  
 }
 
 .logo-icon {
@@ -352,7 +352,7 @@ const handleUserCommand = async (command) => {
 .logo-text {
   font-size: 20px;
   font-weight: 700;
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -404,7 +404,7 @@ const handleUserCommand = async (command) => {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(24, 144, 255, 0.08);
+  background: rgba(255, 106, 0, 0.08);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.3s ease;
@@ -412,8 +412,8 @@ const handleUserCommand = async (command) => {
 }
 
 .nav-item:hover {
-  color: #1890ff;
-  transform: translateY(-2px);
+  color: var(--primary-color);
+  
 }
 
 .nav-item:hover::before {
@@ -422,8 +422,8 @@ const handleUserCommand = async (command) => {
 
 .nav-item.active {
   color: white;
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
-  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.3);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.3);
   font-weight: 600;
 }
 
@@ -452,25 +452,25 @@ const handleUserCommand = async (command) => {
 
 .login-btn {
   background: white;
-  color: #1890ff;
-  border: 1px solid rgba(24, 144, 255, 0.3);
+  color: var(--primary-color);
+  border: 1px solid rgba(255, 106, 0, 0.3);
 }
 
 .login-btn:hover {
-  background: rgba(24, 144, 255, 0.1);
-  border-color: #1890ff;
-  transform: translateY(-2px);
+  background: rgba(255, 106, 0, 0.1);
+  border-color: var(--primary-color);
+  
 }
 
 .register-btn {
-  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
   color: white;
-  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.3);
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.3);
 }
 
 .register-btn:hover {
-  box-shadow: 0 6px 16px rgba(24, 144, 255, 0.4);
-  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 106, 0, 0.4);
+  
 }
 
 .user-info {
@@ -496,7 +496,7 @@ const handleUserCommand = async (command) => {
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(120deg, transparent 0%, rgba(24, 144, 255, 0.1) 50%, transparent 100%);
+  background: linear-gradient(120deg, transparent 0%, rgba(255, 106, 0, 0.1) 50%, transparent 100%);
   transform: translateX(-100%);
   transition: transform 0.6s ease;
 }
@@ -506,9 +506,9 @@ const handleUserCommand = async (command) => {
 }
 
 .user-info:hover {
-  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.2);
-  transform: translateY(-2px);
-  border-color: rgba(24, 144, 255, 0.3);
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.2);
+  
+  border-color: rgba(255, 106, 0, 0.3);
 }
 
 .user-avatar {
@@ -533,7 +533,7 @@ const handleUserCommand = async (command) => {
 
 .user-info:hover .dropdown-icon {
   transform: rotate(180deg);
-  color: #1890ff;
+  color: var(--primary-color);
 }
 
 .user-dropdown-menu {
@@ -548,7 +548,7 @@ const handleUserCommand = async (command) => {
   display: flex;
   align-items: center;
   gap: 12px;
-  background: linear-gradient(135deg, rgba(24, 144, 255, 0.05), rgba(9, 109, 217, 0.05));
+  background: linear-gradient(135deg, rgba(255, 106, 0, 0.05), rgba(232, 95, 0, 0.05));
 }
 
 .dropdown-user-info {
@@ -578,8 +578,8 @@ const handleUserCommand = async (command) => {
 }
 
 .mobile-menu-btn:hover {
-  background: rgba(24, 144, 255, 0.1);
-  color: #1890ff;
+  background: rgba(255, 106, 0, 0.1);
+  color: var(--primary-color);
 }
 
 .mobile-menu-overlay {
@@ -622,7 +622,7 @@ const handleUserCommand = async (command) => {
 }
 
 .mobile-menu-header .el-icon:hover {
-  color: #1890ff;
+  color: var(--primary-color);
 }
 
 .mobile-menu-items {
@@ -643,8 +643,8 @@ const handleUserCommand = async (command) => {
 }
 
 .mobile-menu-item:hover {
-  background: rgba(24, 144, 255, 0.08);
-  color: #1890ff;
+  background: rgba(255, 106, 0, 0.08);
+  color: var(--primary-color);
 }
 
 .mobile-menu-item .el-icon {

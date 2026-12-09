@@ -396,13 +396,13 @@ watch(() => props.visible, handleVisibilityChange)
 }
 
 .tip-icon {
-  color: #409eff;
+  color: var(--primary-color);
   font-size: 16px;
 }
 
 .tip-text {
   font-size: 13px;
-  color: #409eff;
+  color: var(--primary-color);
   font-weight: 500;
 }
 

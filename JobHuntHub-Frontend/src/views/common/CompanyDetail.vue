@@ -394,11 +394,11 @@ onMounted(() => {
   }
 
   .stat-icon.jobs {
-    background: #409eff;
+    background: var(--primary-color);
   }
 
   .stat-icon.views {
-    background: #409eff;
+    background: var(--primary-color);
   }
 
   .stat-icon.applications {
@@ -494,7 +494,7 @@ onMounted(() => {
   }
 
   .meta-tag .el-icon {
-    color: #409eff;
+    color: var(--primary-color);
     font-size: 14px;
   }
 
@@ -520,7 +520,7 @@ onMounted(() => {
   }
 
   .card-title .el-icon {
-    color: #409eff;
+    color: var(--primary-color);
     font-size: 18px;
   }
 
@@ -566,7 +566,7 @@ onMounted(() => {
   .culture-icon {
     width: 36px;
     height: 36px;
-    background: linear-gradient(135deg, #409eff, #66b1ff);
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-hover));
     border-radius: 8px;
     display: flex;
     align-items: center;
@@ -647,7 +647,7 @@ onMounted(() => {
   .job-salary {
     font-size: 18px;
     font-weight: 700;
-    color: #f5576c;
+    color: var(--accent-color);
     flex-shrink: 0;
   }
 
@@ -714,7 +714,7 @@ onMounted(() => {
   width: 40px;
   height: 40px;
   border-radius: 8px;
-  background: #409eff;
+  background: var(--primary-color);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -741,13 +741,13 @@ onMounted(() => {
 }
 
 .website-link {
-  color: #409eff;
+  color: var(--primary-color);
   text-decoration: none;
   transition: all 0.3s ease;
 }
 
 .website-link:hover {
-  color: #66b1ff;
+  color: var(--primary-hover);
   text-decoration: underline;
 }
 

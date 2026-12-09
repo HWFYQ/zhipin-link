@@ -586,7 +586,7 @@ const handleDeleteBackup = async (backup) => {
 }
 
 .settings-menu :deep(.el-menu-item.is-active) {
-  background: #409eff;
+  background: var(--primary-color);
   color: white;
   font-weight: 500;
 }
@@ -649,7 +649,7 @@ const handleDeleteBackup = async (backup) => {
   filter: brightness(1.05);
 }
 
-.storage-item.total-bg { background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%); }
+.storage-item.total-bg { background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%); }
 .storage-item.used-bg { background: linear-gradient(135deg, #e6a23c 0%, #f5c563 100%); }
 .storage-item.free-bg { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
 

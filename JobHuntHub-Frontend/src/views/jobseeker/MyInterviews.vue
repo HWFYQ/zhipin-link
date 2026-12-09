@@ -718,10 +718,10 @@ onMounted(() => {
   flex-shrink: 0;
 }
 
-.stat-icon.total { background: #409eff; }
+.stat-icon.total { background: var(--primary-color); }
 .stat-icon.pending { background: #e6a23c; }
-.stat-icon.confirmed { background: #409eff; }
-.stat-icon.completed { background: #409eff; }
+.stat-icon.confirmed { background: var(--primary-color); }
+.stat-icon.completed { background: var(--primary-color); }
 
 .stat-content {
   flex: 1;
@@ -782,7 +782,7 @@ onMounted(() => {
 .date-day {
   font-size: 24px;
   font-weight: 700;
-  color: #409eff;
+  color: var(--primary-color);
   line-height: 1;
 }
 
@@ -833,7 +833,7 @@ onMounted(() => {
 }
 
 .checklist-icon {
-  color: #409eff;
+  color: var(--primary-color);
   font-size: 16px;
 }
 
@@ -856,7 +856,7 @@ onMounted(() => {
   top: 8px;
   width: 4px;
   height: 4px;
-  background: #409eff;
+  background: var(--primary-color);
   border-radius: 50%;
 }
 
@@ -939,8 +939,8 @@ onMounted(() => {
 
 .interview-item:hover {
   background: white;
-  border-color: #409eff;
-  box-shadow: 0 4px 12px rgba(64, 158, 255, 0.15);
+  border-color: var(--primary-color);
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.15);
   transform: translateY(-2px);
 }
 
@@ -1006,7 +1006,7 @@ onMounted(() => {
 }
 
 .job-title:hover {
-  color: #409eff;
+  color: var(--primary-color);
 }
 
 .company-name {
@@ -1021,7 +1021,7 @@ onMounted(() => {
 }
 
 .company-name:hover {
-  color: #409eff;
+  color: var(--primary-color);
 }
 
 .job-meta {
@@ -1051,7 +1051,7 @@ onMounted(() => {
 }
 
 .detail-item .el-icon {
-  color: #409eff;
+  color: var(--primary-color);
   font-size: 18px;
   margin-top: 2px;
   flex-shrink: 0;

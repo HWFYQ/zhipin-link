@@ -562,8 +562,8 @@ onMounted(() => {
   filter: brightness(1.05);
 }
 
-.stat-box.total-bg { background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%); }
-.stat-box.enabled-bg { background: linear-gradient(135deg, #409eff 0%, #79bbff 100%); }
+.stat-box.total-bg { background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%); }
+.stat-box.enabled-bg { background: linear-gradient(135deg, var(--primary-color) 0%, #ffb580 100%); }
 
 .stat-box.users-bg { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
 .stat-box.perm-bg { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
@@ -615,20 +615,20 @@ onMounted(() => {
   border-radius: 8px;
   cursor: pointer;
   transition: all 0.3s ease;
-  border: 2px solid rgba(64, 158, 255, 0.1);
+  border: 2px solid rgba(255, 106, 0, 0.1);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
 }
 
 .role-card:hover {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   transform: translateY(-2px);
-  border-color: rgba(64, 158, 255, 0.3);
+  border-color: rgba(255, 106, 0, 0.3);
 }
 
 .role-card.active {
-  border-color: #409eff;
-  box-shadow: 0 4px 16px rgba(64, 158, 255, 0.25);
-  background: rgba(64, 158, 255, 0.02);
+  border-color: var(--primary-color);
+  box-shadow: 0 4px 16px rgba(255, 106, 0, 0.25);
+  background: rgba(255, 106, 0, 0.02);
 }
 
 .role-header {
@@ -653,7 +653,7 @@ onMounted(() => {
 .role-code {
   font-size: 12px;
   color: #909399;
-  background: rgba(64, 158, 255, 0.08);
+  background: rgba(255, 106, 0, 0.08);
   padding: 2px 6px;
   border-radius: 4px;
 }
@@ -673,8 +673,8 @@ onMounted(() => {
 }
 
 .action-trigger:hover {
-  color: #409eff;
-  background: rgba(64, 158, 255, 0.06);
+  color: var(--primary-color);
+  background: rgba(255, 106, 0, 0.06);
 }
 
 .role-content {
@@ -750,7 +750,7 @@ onMounted(() => {
 .permission-code {
   font-size: 12px;
   color: #909399;
-  background: rgba(64, 158, 255, 0.08);
+  background: rgba(255, 106, 0, 0.08);
   padding: 2px 8px;
   border-radius: 4px;
   margin-left: auto;
@@ -766,7 +766,7 @@ onMounted(() => {
 .role-card :deep(.el-card__header) {
   padding: 12px 14px;
   border-bottom: 1px solid rgba(0, 0, 0, 0.05);
-  background: rgba(64, 158, 255, 0.02);
+  background: rgba(255, 106, 0, 0.02);
 }
 
 .role-card :deep(.el-card__body) {
@@ -776,7 +776,7 @@ onMounted(() => {
 .permission-card :deep(.el-card__header) {
   padding: 16px 20px;
   border-bottom: 1px solid rgba(0, 0, 0, 0.05);
-  background: rgba(64, 158, 255, 0.02);
+  background: rgba(255, 106, 0, 0.02);
 }
 
 .permission-card :deep(.el-card__body) {
@@ -790,7 +790,7 @@ onMounted(() => {
 }
 
 .permission-card :deep(.el-tree-node__content:hover) {
-  background: rgba(64, 158, 255, 0.06);
+  background: rgba(255, 106, 0, 0.06);
 }
 
 /* Dialog */
@@ -800,7 +800,7 @@ onMounted(() => {
 }
 
 :deep(.el-dialog__header) {
-  background: #409eff;
+  background: var(--primary-color);
   color: white;
   padding: 16px 20px;
   border-radius: 8px 8px 0 0;
