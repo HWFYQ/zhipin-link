@@ -16,7 +16,7 @@
 
 平台在传统招聘业务之上接入大模型能力（Spring AI），为求职者提供简历优化、自我评价生成、职位匹配度分析等辅助，为招聘者提供候选人推荐、面试问题生成、职位描述优化与薪资竞争力分析，帮助双方更高效地完成匹配。
 
-> 本仓库为项目的**公开展示页**，用于介绍项目功能与技术方案。
+> 本仓库为项目的**展示主页**；完整源代码已在 [zhipin-link-source](https://github.com/HWFYQ/zhipin-link-source) 开源，欢迎 Star 与交流。
 
 ## 功能
 
@@ -177,9 +177,10 @@ zhipin-link/
 
 > 截图整理中，即将补充求职者端、招聘者端与管理后台的核心界面，敬请期待。
 
-## 关于源码
+## 源代码
 
-完整源代码在私有仓库 `zhipin-link-source` 中维护，暂不公开。
+完整源代码已开源，欢迎访问：
+👉 [HWFYQ/zhipin-link-source](https://github.com/HWFYQ/zhipin-link-source)
 
 如对项目感兴趣、希望交流技术方案或洽谈合作，欢迎通过以下方式联系：
 GitHub：[@HWFYQ](https://github.com/HWFYQ)
