@@ -34,3 +34,6 @@ JobHuntHubSpringAI-backend/target/
 JobHuntHubSpringAI-backend/uploads/
 JobHuntHubSpringAI-backend/logs/
 JobHuntHubSpringAI-backend/*.log
+
+# ========== 未公开的资源 ==========
+sql/

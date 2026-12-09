@@ -106,8 +106,6 @@ zhipin-link/
 │       ├── service/                  # 业务逻辑与实现
 │       ├── utils/                    # JWT、JSON 等工具
 │       └── websocket/                # 站内消息 WebSocket 处理
-└── sql/
-    └── job_hunt_hub.sql              # 数据库结构 + 演示数据
 ```
 
 ## 数据库设计
@@ -157,11 +155,7 @@ zhipin-link/
 CREATE DATABASE job_hunt_hub DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 ```
 
-```bash
-mysql -u root -p job_hunt_hub < sql/job_hunt_hub.sql
-```
-
-脚本包含表结构和一批演示数据（用户、企业、职位、投递、面试等）。
+> 建表脚本与演示数据未包含在本公开仓库中。数据表结构可参考上方「数据库设计」章节，完整初始化脚本可联系作者获取。
 
 ### 2. 启动后端
 
@@ -245,11 +239,7 @@ mvn spring-boot:run
 ### 1. 准备云数据库
 
 1. 注册 TiDB Cloud，创建 Serverless 集群，记录 host、port（默认 `4000`）、用户名、密码。
-2. 新建数据库 `job_hunt_hub` 并导入 `sql/job_hunt_hub.sql`：
-
-```bash
-mysql -h <host> -P 4000 -u <user> -p --ssl-mode=REQUIRED job_hunt_hub < sql/job_hunt_hub.sql
-```
+2. 新建数据库 `job_hunt_hub`，并导入完整初始化脚本（该脚本未包含在本公开仓库，可联系作者获取）。
 
 3. 后端使用的连接串：
 
